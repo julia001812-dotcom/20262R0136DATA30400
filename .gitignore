@@ -225,3 +225,5 @@ __marimo__/
 # course data & outputs
 data/
 *.csv
+*.npy
+*.pt
