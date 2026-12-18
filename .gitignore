@@ -227,3 +227,4 @@ data/
 *.csv
 *.npy
 *.pt
+models/
